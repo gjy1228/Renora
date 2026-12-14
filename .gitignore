@@ -1,0 +1,7 @@
+*.iso
+*.iso.xz
+*.img
+*.EFI
+*.pdb
+tmp/
+__pycache__/
